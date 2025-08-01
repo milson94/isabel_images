@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria: Os Meus 40 Anos</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Os Meus 40 Anos: Momentos Inesquecíveis</h1>
+            <p>Uma coleção de recordações da minha festa de aniversário.</p>
+            <p class="special-message">Obrigado por fazerem parte deste marco na minha vida.</p>
+        </div>
+        <div class="theme-switcher">
+            <label for="theme-toggle" class="theme-toggle-label">
+                <input type="checkbox" id="theme-toggle" class="theme-toggle-input">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </header>
+
+    <main class="gallery-container" id="gallery-container">
+        <!-- As secções e imagens serão inseridas dinamicamente aqui -->
+    </main>
+
+    <!-- Lightbox melhorado com controlos de slideshow -->
+    <div class="lightbox" id="lightbox">
+        <!-- Controlos Superiores: Fechar e Slideshow -->
+        <div class="lightbox-controls">
+            <button class="control-button" id="slideshow-button" title="Iniciar/Pausar Slideshow">
+                <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="pause-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <span class="control-button close-button" id="close-button" title="Fechar">×</span>
+        </div>
+
+        <!-- Navegação Lateral -->
+        <div class="nav-arrow prev" id="prev-arrow" title="Anterior">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </div>
+        
+        <img class="lightbox-content" id="lightbox-img">
+        
+        <div class="nav-arrow next" id="next-arrow" title="Seguinte">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
